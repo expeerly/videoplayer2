@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!data) return {};
 
-  const pageUrl = `${process.env.SITEBASEURL}/${locale}/${productcategory}/${brandname}/${productname}/${uniqueId}`;
+  const pageUrl = `${process.env.SITEBASEURL}/${locale}/video-reviews/${productcategory}/${brandname}/${productname}/${uniqueId}`;
   const thumbnailUrl = `https://image.mux.com/${data.playbackId}/thumbnail.png`;
   const videoUrl = `https://stream.mux.com/${data.playbackId}/high.mp4`;
 
